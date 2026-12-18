@@ -1,0 +1,10 @@
+{
+  "name": "pond-community",
+  "owner": {
+    "name": "Pond"
+  },
+  "metadata": {
+    "description": "Skills, characters, pipelines and plugins people share from Pond. Each entry is pinned to one commit."
+  },
+  "plugins": []
+}
