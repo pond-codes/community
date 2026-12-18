@@ -6,5 +6,640 @@
   "metadata": {
     "description": "Skills, characters, pipelines and plugins people share from Pond. Each entry is pinned to one commit."
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "kling",
+      "description": "Make videos and images with Kling. Sign in with a Kling Global account (klingai.com accounts in China use a different server).",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://github.com/klingai-tech/claude-plugin",
+      "tags": [
+        "video",
+        "image",
+        "oauth",
+        "paid"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Kling",
+          "summary": [
+            "Sign in with your Kling account",
+            "Paid: spends Kling credits; some models need a membership.",
+            "Claude Code: confirmed. Codex: not confirmed yet."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://github.com/klingai-tech/claude-plugin",
+            "providers": {
+              "claude": "yes",
+              "codex": "untested"
+            },
+            "paid": "Spends Kling credits; some models need a membership."
+          }
+        }
+      }
+    },
+    {
+      "name": "higgsfield",
+      "description": "Make images and videos with Higgsfield's models. Sign in with your Higgsfield account.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://higgsfield.ai/mcp",
+      "tags": [
+        "video",
+        "image",
+        "oauth",
+        "paid"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Higgsfield",
+          "summary": [
+            "Sign in with your Higgsfield account",
+            "Paid: needs a paid Higgsfield plan; generations spend credits.",
+            "Claude Code: confirmed. Codex: not confirmed yet."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://higgsfield.ai/mcp",
+            "providers": {
+              "claude": "yes",
+              "codex": "untested"
+            },
+            "paid": "Needs a paid Higgsfield plan; generations spend credits."
+          }
+        }
+      }
+    },
+    {
+      "name": "runway",
+      "description": "Make videos and images with Runway. Sign in with your Runway account.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://runway.com/mcp",
+      "tags": [
+        "video",
+        "image",
+        "oauth",
+        "paid"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Runway",
+          "summary": [
+            "Sign in with your Runway account",
+            "Paid: spends Runway credits; models depend on your plan.",
+            "Claude Code: confirmed. Codex: not confirmed yet."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://runway.com/mcp",
+            "providers": {
+              "claude": "yes",
+              "codex": "untested"
+            },
+            "paid": "Spends Runway credits; models depend on your plan."
+          }
+        }
+      }
+    },
+    {
+      "name": "elevenlabs",
+      "description": "Voices, speech and sound with ElevenLabs. Sign in and pick a workspace; no key is copied.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp",
+      "tags": [
+        "audio",
+        "voice",
+        "oauth",
+        "paid"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "ElevenLabs",
+          "summary": [
+            "Sign in with your ElevenLabs account",
+            "Paid: spends ElevenLabs credits.",
+            "Claude Code: confirmed. Codex: not confirmed yet.",
+            "Uses the default region; EU, India and Singapore have their own addresses."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp",
+            "providers": {
+              "claude": "yes",
+              "codex": "untested"
+            },
+            "paid": "Spends ElevenLabs credits."
+          }
+        }
+      }
+    },
+    {
+      "name": "fal",
+      "description": "Hundreds of image, video and audio models behind one server, with prices before you generate.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://fal.ai/docs/documentation/setting-up/mcp",
+      "tags": [
+        "image",
+        "video",
+        "audio",
+        "oauth",
+        "paid"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "fal",
+          "summary": [
+            "Sign in with your fal account",
+            "Paid: generations bill fal credits at API prices.",
+            "Claude Code: confirmed. Codex: confirmed."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://fal.ai/docs/documentation/setting-up/mcp",
+            "providers": {
+              "claude": "yes",
+              "codex": "yes"
+            },
+            "paid": "Generations bill fal credits at API prices."
+          }
+        }
+      }
+    },
+    {
+      "name": "ideogram",
+      "description": "Images with readable text from Ideogram. Sign in with your Ideogram account; it can quote a price first.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://ideogram.ai/features/mcp/",
+      "tags": [
+        "image",
+        "oauth",
+        "paid"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Ideogram",
+          "summary": [
+            "Sign in with your Ideogram account",
+            "Paid: pay as you go from $10; 1 credit is 1 cent.",
+            "Claude Code: not confirmed yet. Codex: not confirmed yet."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://ideogram.ai/features/mcp/",
+            "providers": {
+              "claude": "untested",
+              "codex": "untested"
+            },
+            "paid": "Pay as you go from $10; 1 credit is 1 cent."
+          }
+        }
+      }
+    },
+    {
+      "name": "figma",
+      "description": "Read designs, frames and variables from Figma, and write to drafts.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation",
+      "tags": [
+        "design",
+        "oauth"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Figma",
+          "summary": [
+            "Sign in with your Figma account",
+            "Claude Code: confirmed. Codex: confirmed.",
+            "Only clients in Figma's catalog may sign in. Writing outside drafts needs a Full seat."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation",
+            "providers": {
+              "claude": "yes",
+              "codex": "yes"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "github",
+      "description": "Issues, pull requests, code search and Actions on GitHub, with a personal access token kept in your Keychain.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://github.com/github/github-mcp-server",
+      "tags": [
+        "code",
+        "work",
+        "api-key"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "GitHub",
+          "summary": [
+            "Asks for a GitHub personal access token (kept in the Keychain)",
+            "Claude Code: confirmed. Codex: not confirmed yet.",
+            "Not for GitHub Enterprise Server."
+          ],
+          "connect": {
+            "auth": "key",
+            "docs": "https://github.com/github/github-mcp-server",
+            "providers": {
+              "claude": "yes",
+              "codex": "untested"
+            },
+            "key": {
+              "label": "Personal access token",
+              "help": "https://github.com/settings/personal-access-tokens"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "linear",
+      "description": "Find, create and update Linear issues, projects and comments.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://linear.app/docs/mcp",
+      "tags": [
+        "work",
+        "oauth"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Linear",
+          "summary": [
+            "Sign in with your Linear account",
+            "Claude Code: confirmed. Codex: not confirmed yet."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://linear.app/docs/mcp",
+            "providers": {
+              "claude": "yes",
+              "codex": "untested"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "notion",
+      "description": "Search, read and write Notion pages and databases.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+      "tags": [
+        "work",
+        "docs",
+        "oauth"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Notion",
+          "summary": [
+            "Sign in with your Notion account",
+            "Claude Code: confirmed. Codex: not confirmed yet.",
+            "Guests can't connect."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+            "providers": {
+              "claude": "yes",
+              "codex": "untested"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "slack",
+      "description": "Search and send Slack messages and read channels.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://docs.slack.dev/ai/slack-mcp-server/",
+      "tags": [
+        "work",
+        "chat",
+        "oauth"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Slack",
+          "summary": [
+            "Sign in with your Slack account",
+            "Claude Code: not confirmed yet. Codex: not confirmed yet.",
+            "Slack only lets registered Slack apps sign in and has no open registration, so sign-in may be refused. A workspace admin may also need to approve it."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://docs.slack.dev/ai/slack-mcp-server/",
+            "providers": {
+              "claude": "untested",
+              "codex": "untested"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "stripe",
+      "description": "Customers, payments, subscriptions and Stripe's docs. Can move real money: start in a sandbox.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://docs.stripe.com/mcp",
+      "tags": [
+        "payments",
+        "oauth"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Stripe",
+          "summary": [
+            "Sign in with your Stripe account",
+            "Claude Code: confirmed. Codex: confirmed.",
+            "Moves real money. Sign in to a sandbox first; sessions last 14 days."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://docs.stripe.com/mcp",
+            "providers": {
+              "claude": "yes",
+              "codex": "yes"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "supabase",
+      "description": "Tables, SQL, logs and docs for your Supabase projects. Connects read-only.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "tags": [
+        "database",
+        "oauth"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Supabase",
+          "summary": [
+            "Sign in with your Supabase account",
+            "Claude Code: confirmed. Codex: not confirmed yet.",
+            "Read-only by default (the address ends in read_only=true)."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://supabase.com/docs/guides/ai-tools/mcp",
+            "providers": {
+              "claude": "yes",
+              "codex": "untested"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "cloudflare",
+      "description": "Workers, DNS, R2, logs and the rest of the Cloudflare API through one server.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://github.com/cloudflare/mcp",
+      "tags": [
+        "cloud",
+        "oauth"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Cloudflare",
+          "summary": [
+            "Sign in with your Cloudflare account",
+            "Claude Code: not confirmed yet. Codex: not confirmed yet."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://github.com/cloudflare/mcp",
+            "providers": {
+              "claude": "untested",
+              "codex": "untested"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "sentry",
+      "description": "Errors, issues, traces and releases from Sentry.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://docs.sentry.io/ai/mcp/",
+      "tags": [
+        "errors",
+        "oauth"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "Sentry",
+          "summary": [
+            "Sign in with your Sentry account",
+            "Claude Code: confirmed. Codex: not confirmed yet.",
+            "For self-hosted Sentry, set up its local server by hand."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://docs.sentry.io/ai/mcp/",
+            "providers": {
+              "claude": "yes",
+              "codex": "untested"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "posthog",
+      "description": "Insights, feature flags, experiments and errors from PostHog. Picks your US or EU region when you sign in.",
+      "category": "plugin",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pond-codes/community.git",
+        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "pond-codes"
+      },
+      "homepage": "https://posthog.com/docs/model-context-protocol",
+      "tags": [
+        "analytics",
+        "oauth",
+        "paid"
+      ],
+      "metadata": {
+        "pond": {
+          "title": "PostHog",
+          "summary": [
+            "Sign in with your PostHog account",
+            "Paid: queries count as normal PostHog usage.",
+            "Claude Code: confirmed. Codex: confirmed."
+          ],
+          "connect": {
+            "auth": "oauth",
+            "docs": "https://posthog.com/docs/model-context-protocol",
+            "providers": {
+              "claude": "yes",
+              "codex": "yes"
+            },
+            "paid": "Queries count as normal PostHog usage."
+          }
+        }
+      }
+    }
+  ]
 }

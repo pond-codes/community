@@ -39,6 +39,36 @@ pinned to one full commit, so everyone who installs it gets exactly the files th
 - **Share yours** in Pond fills this in for you: it pushes to your repository and opens a pull request here that adds
   `requests/<name>.json`. A maintainer reviews it and folds it into `plugins`.
 
+## Plugins: tool connections
+
+A `plugin` listing is an MCP server. Its repository has a `.mcp.json` at the top, in Claude Code's format, with the server
+under the listing's name:
+
+```json
+{ "mcpServers": { "linear": { "type": "http", "url": "https://mcp.linear.app/mcp" } } }
+```
+
+- Remote servers use `https` and streamable HTTP (`"type": "http"`). Pond doesn't connect SSE servers.
+- A key is never written in the file. Put `${SOME_NAME}` where it goes (`"Authorization": "Bearer ${SOME_NAME}"`); Pond asks
+  for it and keeps it in the macOS Keychain.
+- `metadata.pond.connect` tells Pond how sign-in works: `auth` is `oauth` (the person signs in on the vendor's own page) or
+  `key`; `paid` says when a call spends money or credits; `docs` is the vendor's page; `providers` says, for `claude` and
+  `codex`, whether the vendor confirms that client works (`yes`, `untested` or `no`).
+
+## Official tools
+
+Listings by `pond-codes` carry the Official badge. They connect to each vendor's own hosted server; the servers are in this
+repository's `.mcp.json`.
+
+| Tool | Sign-in | Costs money |
+|---|---|---|
+| Kling, Higgsfield, Runway, ElevenLabs, fal, Ideogram | Vendor account | Yes, credits or a plan |
+| Figma, Linear, Notion, Slack, Stripe, Supabase, Cloudflare, Sentry, PostHog | Vendor account | No (Stripe moves real money) |
+| GitHub | Personal access token | No |
+
+Slack only lets registered Slack apps sign in, so it may refuse Claude Code and Codex. Replicate isn't listed: its hosted
+server speaks SSE only.
+
 ## Pulled listings
 
 `blocked.json` lists entries that were pulled, each with `name`, `url`, optional `shas`, a one-line `reason` and a
