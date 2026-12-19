@@ -1,0 +1,9 @@
+{
+  "name": "github",
+  "version": "1.0.0",
+  "description": "Issues, pull requests, code search and Actions on GitHub, with a personal access token kept in your Keychain.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

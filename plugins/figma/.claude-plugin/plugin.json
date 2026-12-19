@@ -1,0 +1,9 @@
+{
+  "name": "figma",
+  "version": "1.0.0",
+  "description": "Read designs, frames and variables from Figma, and write to drafts.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

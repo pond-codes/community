@@ -1,0 +1,9 @@
+{
+  "name": "elevenlabs",
+  "version": "1.0.0",
+  "description": "Voices, speech and sound with ElevenLabs. Sign in and pick a workspace; no key is copied.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

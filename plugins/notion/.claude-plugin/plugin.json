@@ -1,0 +1,9 @@
+{
+  "name": "notion",
+  "version": "1.0.0",
+  "description": "Search, read and write Notion pages and databases.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

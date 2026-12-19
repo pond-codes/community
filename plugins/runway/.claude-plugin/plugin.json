@@ -1,0 +1,9 @@
+{
+  "name": "runway",
+  "version": "1.0.0",
+  "description": "Make videos and images with Runway. Sign in with your Runway account.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

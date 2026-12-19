@@ -1,0 +1,9 @@
+{
+  "name": "higgsfield",
+  "version": "1.0.0",
+  "description": "Make images and videos with Higgsfield's models. Sign in with your Higgsfield account.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

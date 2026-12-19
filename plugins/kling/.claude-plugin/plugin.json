@@ -1,0 +1,9 @@
+{
+  "name": "kling",
+  "version": "1.0.0",
+  "description": "Make videos and images with Kling. Sign in with a Kling Global account (klingai.com accounts in China use a different server).",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

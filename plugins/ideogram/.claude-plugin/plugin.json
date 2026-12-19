@@ -1,0 +1,9 @@
+{
+  "name": "ideogram",
+  "version": "1.0.0",
+  "description": "Images with readable text from Ideogram. Sign in with your Ideogram account; it can quote a price first.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

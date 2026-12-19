@@ -1,0 +1,9 @@
+{
+  "name": "slack",
+  "version": "1.0.0",
+  "description": "Search and send Slack messages and read channels.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

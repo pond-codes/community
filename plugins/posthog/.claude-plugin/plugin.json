@@ -1,0 +1,9 @@
+{
+  "name": "posthog",
+  "version": "1.0.0",
+  "description": "Insights, feature flags, experiments and errors from PostHog. Picks your US or EU region when you sign in.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

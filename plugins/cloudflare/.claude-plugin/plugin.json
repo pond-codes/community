@@ -1,0 +1,9 @@
+{
+  "name": "cloudflare",
+  "version": "1.0.0",
+  "description": "Workers, DNS, R2, logs and the rest of the Cloudflare API through one server.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

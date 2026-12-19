@@ -1,0 +1,9 @@
+{
+  "name": "sentry",
+  "version": "1.0.0",
+  "description": "Errors, issues, traces and releases from Sentry.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

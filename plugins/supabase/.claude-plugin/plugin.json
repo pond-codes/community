@@ -1,0 +1,9 @@
+{
+  "name": "supabase",
+  "version": "1.0.0",
+  "description": "Tables, SQL, logs and docs for your Supabase projects. Connects read-only.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}

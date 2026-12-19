@@ -1,0 +1,9 @@
+{
+  "name": "stripe",
+  "version": "1.0.0",
+  "description": "Customers, payments, subscriptions and Stripe's docs. Can move real money: start in a sandbox.",
+  "author": {
+    "name": "pond-codes"
+  },
+  "license": "MIT"
+}
