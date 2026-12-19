@@ -34,15 +34,17 @@ pinned to one full commit, so everyone who installs it gets exactly the files th
 
 - One entry per pull request. A new version is a pull request that changes `sha` and `version`.
 - `name` is lowercase letters, digits, `.`, `_` and `-`.
-- `source` is always a `url` source with a `sha`. Entries that download an archive or come from a package registry
+- `source` is a `url` source (the plugin is the whole repository) or a `git-subdir` source (the plugin is one folder, with a
+  `path`), always with a `sha`. Entries that download an archive or come from a package registry
   are not listed. A plugin's MCP server command must come from the pinned repository.
 - **Share yours** in Pond fills this in for you: it pushes to your repository and opens a pull request here that adds
   `requests/<name>.json`. A maintainer reviews it and folds it into `plugins`.
 
 ## Plugins: tool connections
 
-A `plugin` listing is an MCP server. Its repository has a `.mcp.json` at the top, in Claude Code's format, with the server
-under the listing's name:
+A `plugin` listing is one MCP server. Its plugin folder has a `.mcp.json` at the top, in Claude Code's format, with that one
+server under the listing's name. A listing whose plugin lives in a folder of a larger repository uses a `git-subdir` source
+(`"path": "plugins/<name>"`), so installing it adds only its own server; Pond reads the same folder:
 
 ```json
 { "mcpServers": { "linear": { "type": "http", "url": "https://mcp.linear.app/mcp" } } }
@@ -58,7 +60,7 @@ under the listing's name:
 ## Official tools
 
 Listings by `pond-codes` carry the Official badge. They connect to each vendor's own hosted server; the servers are in this
-repository's `.mcp.json`.
+repository, one folder per listing (`plugins/<name>/.mcp.json`).
 
 | Tool | Sign-in | Costs money |
 |---|---|---|

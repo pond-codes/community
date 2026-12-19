@@ -13,9 +13,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/kling",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -54,9 +55,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/higgsfield",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -95,9 +97,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/runway",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -136,9 +139,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/elevenlabs",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -178,9 +182,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/fal",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -220,9 +225,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/ideogram",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -260,9 +266,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/figma",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -298,9 +305,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/github",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -341,9 +349,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/linear",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -378,9 +387,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/notion",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -417,9 +427,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/slack",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -456,9 +467,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/stripe",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -494,9 +506,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/supabase",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -532,9 +545,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/cloudflare",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -569,9 +583,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/sentry",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
@@ -607,9 +622,10 @@
       "category": "plugin",
       "license": "MIT",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/pond-codes/community.git",
-        "sha": "06ccb4cee5162fe8870c24620cfdf793483680b0"
+        "path": "plugins/posthog",
+        "sha": "c792c7a99b3b4ac3f9b9b672f31811101fef4e79"
       },
       "version": "1.0.0",
       "author": {
