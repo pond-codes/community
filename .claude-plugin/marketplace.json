@@ -116,13 +116,13 @@
           "summary": [
             "Sign in with your Runway account",
             "Paid: spends Runway credits; models depend on your plan.",
-            "Claude Code: confirmed. Codex: not confirmed yet."
+            "Claude Code: not confirmed yet. Codex: not confirmed yet."
           ],
           "connect": {
             "auth": "oauth",
             "docs": "https://runway.com/mcp",
             "providers": {
-              "claude": "yes",
+              "claude": "untested",
               "codex": "untested"
             },
             "paid": "Spends Runway credits; models depend on your plan."
@@ -157,14 +157,14 @@
           "summary": [
             "Sign in with your ElevenLabs account",
             "Paid: spends ElevenLabs credits.",
-            "Claude Code: confirmed. Codex: not confirmed yet.",
+            "Claude Code: not confirmed yet. Codex: not confirmed yet.",
             "Uses the default region; EU, India and Singapore have their own addresses."
           ],
           "connect": {
             "auth": "oauth",
             "docs": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp",
             "providers": {
-              "claude": "yes",
+              "claude": "untested",
               "codex": "untested"
             },
             "paid": "Spends ElevenLabs credits."
@@ -359,14 +359,14 @@
           "title": "Linear",
           "summary": [
             "Sign in with your Linear account",
-            "Claude Code: confirmed. Codex: not confirmed yet."
+            "Claude Code: confirmed. Codex: confirmed."
           ],
           "connect": {
             "auth": "oauth",
             "docs": "https://linear.app/docs/mcp",
             "providers": {
               "claude": "yes",
-              "codex": "untested"
+              "codex": "yes"
             }
           }
         }
@@ -397,7 +397,7 @@
           "title": "Notion",
           "summary": [
             "Sign in with your Notion account",
-            "Claude Code: confirmed. Codex: not confirmed yet.",
+            "Claude Code: confirmed. Codex: confirmed.",
             "Guests can't connect."
           ],
           "connect": {
@@ -405,7 +405,7 @@
             "docs": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
             "providers": {
               "claude": "yes",
-              "codex": "untested"
+              "codex": "yes"
             }
           }
         }
@@ -436,15 +436,15 @@
           "title": "Slack",
           "summary": [
             "Sign in with your Slack account",
-            "Claude Code: not confirmed yet. Codex: not confirmed yet.",
-            "Slack only lets registered Slack apps sign in and has no open registration, so sign-in may be refused. A workspace admin may also need to approve it."
+            "Claude Code: not supported. Codex: not supported.",
+            "Won't sign in yet: Slack only lets registered Slack apps sign in and has no open registration, which Claude Code and Codex need. Listed so it is ready when Slack opens it."
           ],
           "connect": {
             "auth": "oauth",
             "docs": "https://docs.slack.dev/ai/slack-mcp-server/",
             "providers": {
-              "claude": "untested",
-              "codex": "untested"
+              "claude": "no",
+              "codex": "no"
             }
           }
         }
@@ -502,7 +502,7 @@
       "author": {
         "name": "pond-codes"
       },
-      "homepage": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "homepage": "https://supabase.com/docs/guides/getting-started/mcp",
       "tags": [
         "database",
         "oauth"
@@ -512,15 +512,15 @@
           "title": "Supabase",
           "summary": [
             "Sign in with your Supabase account",
-            "Claude Code: confirmed. Codex: not confirmed yet.",
+            "Claude Code: confirmed. Codex: confirmed.",
             "Read-only by default (the address ends in read_only=true)."
           ],
           "connect": {
             "auth": "oauth",
-            "docs": "https://supabase.com/docs/guides/ai-tools/mcp",
+            "docs": "https://supabase.com/docs/guides/getting-started/mcp",
             "providers": {
               "claude": "yes",
-              "codex": "untested"
+              "codex": "yes"
             }
           }
         }

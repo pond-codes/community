@@ -66,7 +66,7 @@ repository's `.mcp.json`.
 | Figma, Linear, Notion, Slack, Stripe, Supabase, Cloudflare, Sentry, PostHog | Vendor account | No (Stripe moves real money) |
 | GitHub | Personal access token | No |
 
-Slack only lets registered Slack apps sign in, so it may refuse Claude Code and Codex. Replicate isn't listed: its hosted
+Slack won't sign in yet: it only lets registered Slack apps sign in, with no open registration for Claude Code or Codex. Replicate isn't listed: its hosted
 server speaks SSE only.
 
 ## Pulled listings
